@@ -53,25 +53,190 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Assets Analysis | Post absorption ratio, Post turbulence index |
-| Assets Correlation Matrix | Post correlation matrix, Post correlation matrix bounds, Post denoised correlation matrix, Post correlation matrix distance, Post correlation matrix effective rank, Post correlation matrix informativeness, Post nearest correlation matrix, Post random correlation matrix, Post correlation matrix shrinkage, Post theoryimplied correlation matrix, Post correlation matrix validation |
-| Assets Covariance Matrix | Post covariance matrix, Post covariance matrix effective rank, Post exponentially weighted covariance matrix, Post covariance matrix validation |
-| Assets Kurtosis | Post kurtosis |
-| Assets Prices | Post adjusted prices, Post forwardadjusted prices |
-| Assets Returns | Post arithmetic returns, Post arithmetic average return |
-| Assets Returns Simulation | Post bootstrap |
-| Assets Skewness | Post skewness |
-| Assets Variance | Post variance |
-| Assets Volatility | Post volatility |
-| Factors | Post residualization |
-| Portfolio Analysis | Post alpha, Post beta, Post conditional value at risk, Post return contributions, Post risk contributions, Post correlation spectrum, Post diversification ratio, Post drawdowns, Post effective number of bets, Post factor exposures, Post meanvariance efficient frontier, Post meanvariance minimum variance frontier, Post arithmetic return, Post arithmetic average return, Post tracking error, Post ulcer index, Post ulcer performance index, Post value at risk, Post volatility |
-| Portfolio Analysis Sharpe Ratio | Post sharpe ratio, Post biasadjusted sharpe ratio, Post sharpe ratio confidence interval, Post probabilistic sharpe ratio, Post minimum track record length |
-| Portfolio Construction | Post investable portfolio, Post mimicking portfolio, Post random portfolio |
-| Portfolio Optimization | Post equal risk contributions portfolio, Post equal sharpe ratio contributions portfolio, Post equal volatility weighted portfolio, Post equal weighted portfolio, Post hierarchical risk parity portfolio, Post hierarchical clusteringbased risk parity portfolio, Post inverse variance weighted portfolio, Post inverse volatility weighted portfolio, Post market capitalization weighted portfolio, Post maximum decorrelation portfolio, Post maximum ulcer performance index portfolio, Post minimum correlation portfolio, Post minimum ulcer index portfolio, Post most diversified portfolio |
-| Portfolio Optimization Mean Variance | Post maximum return portfolio, Post diversified maximum return portfolio, Post subset resamplingbased maximum return portfolio, Post maximum sharpe ratio portfolio, Post diversified maximum sharpe ratio portfolio, Post subset resamplingbased maximum sharpe ratio portfolio, Post meanvariance efficient portfolio, Post diversified meanvariance efficient portfolio, Post subset resamplingbased meanvariance efficient portfolio, Post minimum variance portfolio, Post diversified minimum variance portfolio, Post subset resamplingbased minimum variance portfolio |
-| Portfolio Simulation | Post driftweight portfolio rebalancing, Post fixedweight portfolio rebalancing, Post randomweight portfolio rebalancing |
+<details>
+<summary><b>Assets Analysis</b> (2 operations)</summary>
+
+- Post Absorption Ratio
+- Post Turbulence Index
+
+</details>
+
+<details>
+<summary><b>Assets Correlation Matrix</b> (11 operations)</summary>
+
+- Post Correlation Matrix
+- Post Correlation Matrix Bounds
+- Post Denoised Correlation Matrix
+- Post Correlation Matrix Distance
+- Post Correlation Matrix Effective Rank
+- Post Correlation Matrix Informativeness
+- Post Nearest Correlation Matrix
+- Post Random Correlation Matrix
+- Post Correlation Matrix Shrinkage
+- Post Theory Implied Correlation Matrix
+- Post Correlation Matrix Validation
+
+</details>
+
+<details>
+<summary><b>Assets Covariance Matrix</b> (4 operations)</summary>
+
+- Post Covariance Matrix
+- Post Covariance Matrix Effective Rank
+- Post Exponentially Weighted Covariance Matrix
+- Post Covariance Matrix Validation
+
+</details>
+
+<details>
+<summary><b>Assets Kurtosis</b> (1 operations)</summary>
+
+- Post Kurtosis
+
+</details>
+
+<details>
+<summary><b>Assets Prices</b> (2 operations)</summary>
+
+- Post Adjusted Prices
+- Post Forward Adjusted Prices
+
+</details>
+
+<details>
+<summary><b>Assets Returns</b> (2 operations)</summary>
+
+- Post Arithmetic Returns
+- Post Arithmetic Average Return
+
+</details>
+
+<details>
+<summary><b>Assets Returns Simulation</b> (1 operations)</summary>
+
+- Post Bootstrap
+
+</details>
+
+<details>
+<summary><b>Assets Skewness</b> (1 operations)</summary>
+
+- Post Skewness
+
+</details>
+
+<details>
+<summary><b>Assets Variance</b> (1 operations)</summary>
+
+- Post Variance
+
+</details>
+
+<details>
+<summary><b>Assets Volatility</b> (1 operations)</summary>
+
+- Post Volatility
+
+</details>
+
+<details>
+<summary><b>Factors</b> (1 operations)</summary>
+
+- Post Residualization
+
+</details>
+
+<details>
+<summary><b>Portfolio Analysis</b> (19 operations)</summary>
+
+- Post Alpha
+- Post Beta
+- Post Conditional Value At Risk
+- Post Return Contributions
+- Post Risk Contributions
+- Post Correlation Spectrum
+- Post Diversification Ratio
+- Post Drawdowns
+- Post Effective Number of Bets
+- Post Factor Exposures
+- Post Mean Variance Efficient Frontier
+- Post Mean Variance Minimum Variance Frontier
+- Post Arithmetic Return
+- Post Arithmetic Average Return
+- Post Tracking Error
+- Post Ulcer Index
+- Post Ulcer Performance Index
+- Post Value At Risk
+- Post Volatility
+
+</details>
+
+<details>
+<summary><b>Portfolio Analysis Sharpe Ratio</b> (5 operations)</summary>
+
+- Post Sharpe Ratio
+- Post Bias Adjusted Sharpe Ratio
+- Post Sharpe Ratio Confidence Interval
+- Post Probabilistic Sharpe Ratio
+- Post Minimum Track Record Length
+
+</details>
+
+<details>
+<summary><b>Portfolio Construction</b> (3 operations)</summary>
+
+- Post Investable Portfolio
+- Post Mimicking Portfolio
+- Post Random Portfolio
+
+</details>
+
+<details>
+<summary><b>Portfolio Optimization</b> (14 operations)</summary>
+
+- Post Equal Risk Contributions Portfolio
+- Post Equal Sharpe Ratio Contributions Portfolio
+- Post Equal Volatility Weighted Portfolio
+- Post Equal Weighted Portfolio
+- Post Hierarchical Risk Parity Portfolio
+- Post Hierarchical Clustering Based Risk Parity Portfolio
+- Post Inverse Variance Weighted Portfolio
+- Post Inverse Volatility Weighted Portfolio
+- Post Market Capitalization Weighted Portfolio
+- Post Maximum Decorrelation Portfolio
+- Post Maximum Ulcer Performance Index Portfolio
+- Post Minimum Correlation Portfolio
+- Post Minimum Ulcer Index Portfolio
+- Post Most Diversified Portfolio
+
+</details>
+
+<details>
+<summary><b>Portfolio Optimization Mean Variance</b> (12 operations)</summary>
+
+- Post Maximum Return Portfolio
+- Post Diversified Maximum Return Portfolio
+- Post Subset Resampling Based Maximum Return Portfolio
+- Post Maximum Sharpe Ratio Portfolio
+- Post Diversified Maximum Sharpe Ratio Portfolio
+- Post Subset Resampling Based Maximum Sharpe Ratio Portfolio
+- Post Mean Variance Efficient Portfolio
+- Post Diversified Mean Variance Efficient Portfolio
+- Post Subset Resampling Based Mean Variance Efficient Portfolio
+- Post Minimum Variance Portfolio
+- Post Diversified Minimum Variance Portfolio
+- Post Subset Resampling Based Minimum Variance Portfolio
+
+</details>
+
+<details>
+<summary><b>Portfolio Simulation</b> (3 operations)</summary>
+
+- Post Drift weight Portfolio Rebalancing
+- Post Fixed weight Portfolio Rebalancing
+- Post Random weight Portfolio Rebalancing
+
+</details>
 
 ---
 

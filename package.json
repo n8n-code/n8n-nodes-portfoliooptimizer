@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-portfoliooptimizer",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Portfolio Optimizer is a Web API to analyze and optimize investment portfolios (collection of financial assets such as stocks, bonds, ETFs, crypto-currencie..",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-portfoliooptimizer",
@@ -11,7 +11,7 @@
     "n8n-community-node-package",
     "openapi",
     "swagger",
-    "api",
+    "API",
     "automation",
     "workflow",
     "portfoliooptimizer"

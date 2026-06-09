@@ -19,14 +19,14 @@ import { portfolioSimulationDescription } from './resources/portfolio-simulation
 
 export class Portfoliooptimizer implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'portfoliooptimizer',
+		displayName: 'Portfoliooptimizer',
 		name: 'N8nDevPortfoliooptimizer',
 		icon: { light: 'file:./portfoliooptimizer.png', dark: 'file:./portfoliooptimizer.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'Portfolio Optimizer is a Web API to analyze and optimize investment portfolios (collection of financial assets such as stocks, bonds, ETFs, crypto-currencie..',
-		defaults: { name: 'portfoliooptimizer' },
+		defaults: { name: 'Portfoliooptimizer' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

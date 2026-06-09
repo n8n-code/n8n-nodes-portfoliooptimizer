@@ -8,7 +8,7 @@ import type {
 export class PortfoliooptimizerApi implements ICredentialType {
 	name = 'N8nDevPortfoliooptimizerApi';
 
-	displayName = 'portfoliooptimizer API';
+	displayName = 'Portfoliooptimizer API';
 
 	icon: Icon = { light: 'file:../nodes/Portfoliooptimizer/portfoliooptimizer.png', dark: 'file:../nodes/Portfoliooptimizer/portfoliooptimizer.dark.png' };
 
@@ -22,7 +22,7 @@ export class PortfoliooptimizerApi implements ICredentialType {
 			default: 'https://api.portfoliooptimizer.io/v1',
 			required: true,
 			placeholder: 'https://api.portfoliooptimizer.io/v1',
-			description: 'The base URL of your portfoliooptimizer API server',
+			description: 'The base URL of your Portfoliooptimizer API server',
 		},
 		{
 			displayName: 'API Key',
